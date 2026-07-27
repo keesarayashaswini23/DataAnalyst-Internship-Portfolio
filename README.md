@@ -1,4 +1,5 @@
 Keesara-Yashaswini-DataAnalyst-Internship-Portfolio
+
 Data Analytics Internship Portfolio showcasing data cleaning, EDA, SQL, Power BI dashboards, data storytelling, and hypothesis testing projects.
 
 📊 Data Analyst Internship Portfolio
@@ -50,7 +51,6 @@ Repository:
 **https://github.com/keesarayashaswini23/Data-Storytelling-Statistical-Validation**
 
 🛠️ Tools & Technologies
-
 Python
 Pandas
 SQL
@@ -60,7 +60,6 @@ Git
 GitHub
 
 💡 Skills Demonstrated
-
 Data Cleaning & Preprocessing
 Exploratory Data Analysis (EDA)
 SQL Querying
@@ -70,11 +69,11 @@ Business Storytelling
 Hypothesis Testing
 Business Insights & Recommendations
 Version Control using GitHub
+
 📄 Final Presentation
 The final internship presentation is included in this repository.
 
 📚 Key Learnings
-
 Through this internship, I gained hands-on experience in:
 
 Cleaning and preparing datasets
@@ -86,11 +85,9 @@ Communicating insights through data storytelling
 Managing projects using GitHub
 
 🙏 Acknowledgement
-
 I sincerely thank ApexPlanet Software Pvt. Ltd. for providing this internship opportunity and helping me strengthen my practical skills in Data Analytics.
 
 📬 Contact
-
 Name: Keesara Yashaswini
 
 Thank you for visiting my Data Analytics Internship Portfolio!
