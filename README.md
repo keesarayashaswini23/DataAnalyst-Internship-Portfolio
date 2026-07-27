@@ -13,17 +13,25 @@ To gain practical experience in data analysis by working on real-world datasets 
 📂 Internship Tasks
 
 🔹 Task 1 – Data Immersion Wrangling
+
 Loaded and explored the dataset
+
 Handled missing values
+
 Removed duplicate records
+
 Converted data types
+
 Created new features (Month, Year, Age Group)
+
 Saved the cleaned dataset
+
 Repository:
 
 **https://github.com/keesarayashaswini23/Data_Immersion_Wrangling**
 
 🔹 Task 2 – Exploratory Data Analysis (EDA) & Business Intelligence
+
 Performed descriptive statistics
 Created visualizations
 Wrote SQL queries to answer business questions
