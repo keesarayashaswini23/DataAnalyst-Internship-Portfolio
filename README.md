@@ -1,97 +1,139 @@
-Keesara-Yashaswini-DataAnalyst-Internship-Portfolio
+# Keesara-Yashaswini-DataAnalyst-Internship-Portfolio
 
-Data Analytics Internship Portfolio showcasing data cleaning, EDA, SQL, Power BI dashboards, data storytelling, and hypothesis testing projects.
+**Data Analytics Internship Portfolio** showcasing **data cleaning, exploratory data analysis (EDA), SQL, Power BI dashboards, data storytelling, and hypothesis testing** projects.
 
-📊 Data Analyst Internship Portfolio
+---
 
-👋 About                 
-Welcome to my Data Analytics Internship Portfolio. This repository showcases all the tasks completed during my internship, covering the complete data analytics workflow from data cleaning to business storytelling and statistical validation.
+# 📊 Data Analyst Internship Portfolio
 
-🎯 Internship Objective                   
-To gain practical experience in data analysis by working on real-world datasets using Python, SQL, Excel, and Power BI, and to build interactive dashboards and data-driven business insights.
+## 👋 About
 
-📂 Internship Tasks
+Welcome to my **Data Analytics Internship Portfolio**. This repository showcases all the tasks completed during my internship, covering the complete data analytics workflow—from **data cleaning** to **business storytelling** and **statistical validation**.
 
-🔹 Task 1 – Data Immersion Wrangling
+---
 
-Loaded and explored the dataset   
-Handled missing values  
-Removed duplicate records  
-Converted data types   
-Created new features (Month, Year, Age Group)                                                                
-Saved the cleaned dataset
+## 🎯 Internship Objective
 
-Repository:
+To gain practical experience in **Data Analytics** by working on real-world datasets using **Python, SQL, Microsoft Excel, and Power BI**, while building interactive dashboards and generating data-driven business insights.
 
-**https://github.com/keesarayashaswini23/Data_Immersion_Wrangling**
+---
 
-🔹 Task 2 – Exploratory Data Analysis (EDA) & Business Intelligence
+# 📂 Internship Tasks
 
-Performed descriptive statistics               
-Created visualizations           
-Wrote SQL queries to answer business questions              
-Identified trends and patterns                       
-Repository:
+## 🔹 Task 1 – Data Immersion Wrangling
 
-**https://github.com/keesarayashaswini23/Exploratory-Data-Analysis-EDA-Business-Intelligence**
+**Activities Performed:**
+- Loaded and explored the dataset
+- Handled missing values
+- Removed duplicate records
+- Converted data types
+- Created new features (**Month, Year, Age Group**)
+- Saved the cleaned dataset
 
-🔹 Task 3 –Deep-Dive Analysis & Interactive Dashboarding
+**Repository:**
 
-Built an interactive Power BI dashboard         
-Created KPI Cards             
-Added charts and slicers                 
-Developed an interactive business dashboard                    
-Repository:
+🔗 https://github.com/keesarayashaswini23/Data_Immersion_Wrangling
 
-**https://github.com/keesarayashaswini23/Interactive_Dashboard**
+---
 
-🔹 Task 4 – Data Storytelling & Statistical Validation
+## 🔹 Task 2 – Exploratory Data Analysis (EDA) & Business Intelligence
 
-Prepared a business presentation                     
-Performed hypothesis testing using Python                 
-Generated business insights                    
-Provided business recommendations                     
-Repository:
+**Activities Performed:**
+- Performed descriptive statistics
+- Created visualizations
+- Wrote SQL queries to answer business questions
+- Identified trends and patterns
 
-**https://github.com/keesarayashaswini23/Data-Storytelling-Statistical-Validation**
+**Repository:**
 
-🛠️ Tools & Technologies                
-Python           
-Pandas          
-SQL            
-Microsoft Excel            
-Power BI           
-Git               
-GitHub               
+🔗 https://github.com/keesarayashaswini23/Exploratory-Data-Analysis-EDA-Business-Intelligence
 
-💡 Skills Demonstrated                  
-Data Cleaning & Preprocessing       
-Exploratory Data Analysis (EDA)              
-SQL Querying        
-Data Visualization                 
-Dashboard Development                
-Business Storytelling                
-Hypothesis Testing            
-Business Insights & Recommendations                
-Version Control using GitHub                
+---
 
-📄 Final Presentation                       
+## 🔹 Task 3 – Deep-Dive Analysis & Interactive Dashboarding
+
+**Activities Performed:**
+- Built an interactive Power BI dashboard
+- Created KPI cards
+- Added charts and slicers
+- Developed an interactive business dashboard
+
+**Repository:**
+
+🔗 https://github.com/keesarayashaswini23/Interactive_Dashboard
+
+---
+
+## 🔹 Task 4 – Data Storytelling & Statistical Validation
+
+**Activities Performed:**
+- Prepared a business presentation
+- Performed hypothesis testing using Python
+- Generated business insights
+- Provided business recommendations
+
+**Repository:**
+
+🔗 https://github.com/keesarayashaswini23/Data-Storytelling-Statistical-Validation
+
+---
+
+# 🛠️ Tools & Technologies
+
+- **Python**
+- **Pandas**
+- **SQL**
+- **Microsoft Excel**
+- **Power BI**
+- **Git**
+- **GitHub**
+
+---
+
+# 💡 Skills Demonstrated
+
+- **Data Cleaning & Preprocessing**
+- **Exploratory Data Analysis (EDA)**
+- **SQL Querying**
+- **Data Visualization**
+- **Dashboard Development**
+- **Business Storytelling**
+- **Hypothesis Testing**
+- **Business Insights & Recommendations**
+- **Version Control using Git & GitHub**
+
+---
+
+# 📄 Final Presentation
+
 The final internship presentation is included in this repository.
 
-📚 Key Learnings                         
-Through this internship, I gained hands-on experience in:                   
-Cleaning and preparing datasets              
-Performing exploratory data analysis              
-Writing SQL queries for business analysis              
-Building interactive Power BI dashboards               
-Applying statistical hypothesis testing             
-Communicating insights through data storytelling                
-Managing projects using GitHub          
+---
 
-🙏 Acknowledgement                     
-I sincerely thank ApexPlanet Software Pvt. Ltd. for providing this internship opportunity and helping me strengthen my practical skills in Data Analytics.
+# 📚 Key Learnings
 
-📬 Contact                    
-Name: Keesara Yashaswini
+Through this internship, I gained hands-on experience in:
 
-Thank you for visiting my Data Analytics Internship Portfolio!
+- Cleaning and preparing datasets
+- Performing exploratory data analysis
+- Writing SQL queries for business analysis
+- Building interactive Power BI dashboards
+- Applying statistical hypothesis testing
+- Communicating insights through data storytelling
+- Managing projects using GitHub
+
+---
+
+# 🙏 Acknowledgement
+
+I sincerely thank **ApexPlanet Software Pvt. Ltd.** for providing this internship opportunity and helping me strengthen my practical skills in **Data Analytics**.
+
+---
+
+# 📬 Contact
+
+**Name:** Keesara Yashaswini
+
+---
+
+⭐ **Thank you for visiting my Data Analytics Internship Portfolio!**
