@@ -14,16 +14,11 @@ To gain practical experience in data analysis by working on real-world datasets 
 
 🔹 Task 1 – Data Immersion Wrangling
 
-Loaded and explored the dataset
-
-Handled missing values
-
-Removed duplicate records
-
-Converted data types
-
-Created new features (Month, Year, Age Group)
-
+Loaded and explored the dataset   
+Handled missing values  
+Removed duplicate records  
+Converted data types   
+Created new features (Month, Year, Age Group)                                                                
 Saved the cleaned dataset
 
 Repository:
